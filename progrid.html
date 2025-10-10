@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile Page (Grid)</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 40px;
+      background: #f0f4f8;
+    }
+
+    .profile-grid {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      background-color: #fff;
+      border-radius: 12px;
+      max-width: 900px;
+      margin: auto;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+
+    .profile-grid img {
+      width: 100%;
+      max-width: 250px;
+      border-radius: 12px;
+      margin: 40px auto;
+      display: block;
+      box-shadow: 0 0 8px rgba(0,0,0,0.2);
+    }
+
+    .profile-info {
+      padding: 40px;
+    }
+
+    .profile-info h1 {
+      margin-top: 0;
+      color: #1b4965;
+    }
+
+    .profile-info p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .social-links {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+      gap: 10px;
+    }
+
+    .social-links a {
+      text-decoration: none;
+      color: #0077b6;
+    }
+
+    @media (max-width: 768px) {
+      .profile-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .profile-info {
+        padding: 20px;
+      }
+
+      .social-links {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="profile-grid">
+    <div>
+        <img style="height:130px;width:90px;" src="C:\Users\Siri\Pictures\photo.jpg" alt="Profile Picture">
+      <!-- Make sure the file name matches your uploaded image -->
+    </div>
+    <div class="profile-info">
+       <h1>Siri Chandana</h1>
+      <p><b>Pursuing:</b> CSE Btech</p>
+      <p><b>Location:</b> Telangana, India</p>
+      <p>I am  engineering student forrm CVR college of engineering</p>
+      <div class="social-links">
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+        <a href="#">Instagram</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

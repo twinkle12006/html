@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile Page (Flex)</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 40px;
+      background-color: #eef2f5;
+    }
+
+    .profile-container {
+      display: flex;
+      flex-wrap: wrap;
+      background-color: #ffffff;
+      border-radius: 12px;
+      max-width: 900px;
+      margin: auto;
+      box-shadow: 0 0 12px rgba(0,0,0,0.1);
+      overflow: hidden;
+    }
+
+    .profile-image {
+      flex: 1 1 300px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .profile-image img {
+      width: 100%;
+      max-width: 250px;
+      border-radius: 12px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.2);
+    }
+
+    .profile-info {
+      flex: 2 1 400px;
+      padding: 20px 30px;
+    }
+
+    .profile-info h1 {
+      margin-top: 0;
+      color: #023e8a;
+    }
+
+    .profile-info p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .social-links {
+      margin-top: 20px;
+      display: flex;
+      gap: 15px;
+    }
+
+    .social-links a {
+      text-decoration: none;
+      color: #0077b6;
+    }
+
+    @media (max-width: 768px) {
+      .profile-container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .profile-info {
+        padding: 20px;
+      }
+
+      .social-links {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="profile-container">
+    <div class="profile-image">
+      <img style="height:130px;width:90px;" src="C:\Users\Siri\Pictures\photo.jpg" alt="Profile Picture">
+      <!-- Replace with the correct image file name -->
+    </div>
+    <div class="profile-info">
+      <h1>Siri Chandana</h1>
+      <p><b>Pursuing:</b> CSE Btech</p>
+      <p><b>Location:</b> Telangana, India</p>
+      <p>I am  engineering student forrm CVR college of engineering</p>
+      <div class="social-links">
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+        <a href="#">Instagram</a>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
