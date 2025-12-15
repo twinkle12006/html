@@ -10,6 +10,9 @@ public class Employee
 	public String getName(){
 		return this.name;
 	}
+	public int getd(){
+		return this.id;
+	}
 	public int getId(){
 		return this.id;
 	}
